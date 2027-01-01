@@ -1,0 +1,104 @@
+{
+  "corpus": "james-corpus-v1",
+  "source": "full public-domain texts of the firm's 24-book PD library (Project Gutenberg, headers stripped)",
+  "books": [
+    {
+      "gutenberg_id": 76,
+      "bytes": 602618
+    },
+    {
+      "gutenberg_id": 84,
+      "bytes": 428892
+    },
+    {
+      "gutenberg_id": 408,
+      "bytes": 408966
+    },
+    {
+      "gutenberg_id": 731,
+      "bytes": 1800535
+    },
+    {
+      "gutenberg_id": 944,
+      "bytes": 1207533
+    },
+    {
+      "gutenberg_id": 1228,
+      "bytes": 950683
+    },
+    {
+      "gutenberg_id": 1232,
+      "bytes": 288220
+    },
+    {
+      "gutenberg_id": 1342,
+      "bytes": 752442
+    },
+    {
+      "gutenberg_id": 1404,
+      "bytes": 1166973
+    },
+    {
+      "gutenberg_id": 1497,
+      "bytes": 1224373
+    },
+    {
+      "gutenberg_id": 1661,
+      "bytes": 587715
+    },
+    {
+      "gutenberg_id": 2680,
+      "bytes": 405527
+    },
+    {
+      "gutenberg_id": 2701,
+      "bytes": 1256486
+    },
+    {
+      "gutenberg_id": 2707,
+      "bytes": 895895
+    },
+    {
+      "gutenberg_id": 3207,
+      "bytes": 1235182
+    },
+    {
+      "gutenberg_id": 3300,
+      "bytes": 2448983
+    },
+    {
+      "gutenberg_id": 4359,
+      "bytes": 457853
+    },
+    {
+      "gutenberg_id": 4363,
+      "bytes": 388872
+    },
+    {
+      "gutenberg_id": 7116,
+      "bytes": 487649
+    },
+    {
+      "gutenberg_id": 7142,
+      "bytes": 1197419
+    },
+    {
+      "gutenberg_id": 14474,
+      "bytes": 226934
+    },
+    {
+      "gutenberg_id": 15776,
+      "bytes": 433113
+    },
+    {
+      "gutenberg_id": 24518,
+      "bytes": 1664839
+    },
+    {
+      "gutenberg_id": 30155,
+      "bytes": 190697
+    }
+  ],
+  "total_bytes": 20708447,
+  "sha256": "20f9bee72e9c9b5501248c882a81c4523585e175a2ca7ff827a1f79dce4025b8"
+}

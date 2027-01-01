@@ -1,0 +1,59 @@
+{
+  "name": "JAMES",
+  "state": "training",
+  "stage": "nursery",
+  "seed": 4401,
+  "corpus_books_gutenberg_ids": [
+    1497,
+    1404
+  ],
+  "step": 4600,
+  "train_loss": 0.4542,
+  "val_loss": 1.1348,
+  "best_val_loss": 1.1348,
+  "tokens_seen": 39628800,
+  "params": 1915008,
+  "lr": 0.001784365369040028,
+  "born_at": "2026-11-13T18:43:29-0500",
+  "corpus_bytes": 2347456,
+  "corpus_sha256": "8c036abd34bb3ba6e1fff4c3da0fc3fa8ea6eb349c8a063e0cec4a82d9ababae",
+  "sample": "James with the authority of the lat State and they should\ncontribute such a supposition in the whole city of never a the composition\nof government, will be modern more chases the government of the men live ",
+  "feed": [
+    {
+      "src": "nursery",
+      "text": "to conduct us into others\nstill more dangerous, and more extravagant. As if the tone of government\nhad been found too high, or too rigid, the doctrines they teach are\ncalculated to induce us t"
+    },
+    {
+      "src": "eric",
+      "text": "s. But I want u to train it the way a samurai warrior was trained from child birth to be a warrior and in this case. He's an agent of my firm\nUr cleared to train James. But I want u to train i"
+    },
+    {
+      "src": "eric",
+      "text": "e. He's an agent of my firm\nUr cleared to train James. But I want u to train it the way a samurai warrior was trained from child birth to be a warrior and in this case. He's an agent of my fir"
+    },
+    {
+      "src": "eric",
+      "text": "irth to be a warrior and in this case. He's an agent of my firm\nUr cleared to train James. But I want u to train it the way a samurai warrior was trained from child birth to be a warrior and i"
+    },
+    {
+      "src": "eric",
+      "text": "train James. But I want u to train it the way a samurai warrior was trained from child birth to be a warrior and in this case. He's an agent of my firm\nUr cleared to train James. But I want u "
+    },
+    {
+      "src": "eric",
+      "text": "om child birth to be a warrior and in this case. He's an agent of my firm\nUr cleared to train James. But I want u to train it the way a samurai warrior was trained from child birth to be a war"
+    },
+    {
+      "src": "eric",
+      "text": "t the way a samurai warrior was trained from child birth to be a warrior and in this case. He's an agent of my firm\nUr cleared to train James. But I want u to train it the way a samurai warrio"
+    },
+    {
+      "src": "nursery",
+      "text": "t, have afforded little or no additional security against the\ndanger apprehended; and the want of it will never be considered, by\nan impartial and judicious examiner, as a serious, still less "
+    }
+  ],
+  "eric_feed_bytes": 166,
+  "remedial_bytes": 1457,
+  "updated_at": "2026-11-14T03:33:19+0000",
+  "uptime_s_this_run": 880
+}

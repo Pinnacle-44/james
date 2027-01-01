@@ -1,0 +1,27 @@
+{
+  "name": "JAMES",
+  "born_at": "2026-11-13T18:43:29-0500",
+  "seed": 4401,
+  "config": {
+    "vocab_size": 256,
+    "block_size": 192,
+    "n_layer": 4,
+    "n_head": 4,
+    "n_embd": 192,
+    "dropout": 0.0,
+    "batch_size": 24,
+    "lr": 0.002,
+    "min_lr": 0.0002,
+    "warmup_steps": 100,
+    "eval_every": 200,
+    "ckpt_every": 200,
+    "status_every": 20
+  },
+  "params": 1915008,
+  "corpus_sha256": "20f9bee72e9c9b5501248c882a81c4523585e175a2ca7ff827a1f79dce4025b8",
+  "corpus_bytes": 20708447,
+  "initial_weights_sha256": "9e8d6640a045be3c987d1027bf43100d32aaecea3848c89d70ac2e4fdb069c9c",
+  "note": "Randomly initialized. No pretrained weights, no pretrained tokenizer. Byte-level.",
+  "restarted_at": "2026-11-13T19:03:10-0500",
+  "restart_note": "Restarted to birth at Eric's order (Nov 13 ~19:02 EST): he is a baby \u2014 not learning anything yet. Same seed, same initial weights; all learned state wiped."
+}
